@@ -1,0 +1,9 @@
+{
+  "name": "決鬥 Duel",
+  "description": "用遊戲重新定義對話。在情緒最高漲的時候，插入一個完全出乎意料的輕鬆有趣體驗用以化解衝突。",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
